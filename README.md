@@ -8,4 +8,3 @@ Currently based in Stuttgart, Germany, and focused on **Python automation** and 
 - **Languages:** English (C1), Ukrainian/Russian (native), German (A2 → B1 in progress), Polish (B1).
 
 📫 Reach out via [LinkedIn](www.linkedin.com/in/aleksejapt)
-р
